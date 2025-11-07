@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chat with Agentic RAG - Ask questions and get intelligent answers">
+    <title>Chat - Agentic RAG</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>Agentic RAG</h1>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/chat.html" class="active">Chat</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="chat-page">
+        <div class="container">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Chat with Agentic RAG</h2>
+                    <p>Ask questions and get intelligent, context-aware answers</p>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <p>Hello! I'm your Agentic RAG assistant. I can help you find information using multiple sources including Google Search, Wikipedia, ArXiv, and custom knowledge bases.</p>
+                            <p>Try asking me questions like:</p>
+                            <ul>
+                                <li>"Tell me about LangSmith"</li>
+                                <li>"What are the latest developments in quantum computing?"</li>
+                                <li>"Explain the theory of relativity"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <form id="chatForm" class="chat-form">
+                        <textarea 
+                            id="userInput" 
+                            placeholder="Type your question here..." 
+                            rows="3"
+                            required
+                        ></textarea>
+                        <button type="submit" class="btn btn-primary" id="sendButton">
+                            <span id="sendButtonText">Send</span>
+                            <span id="sendButtonLoader" class="loader" style="display: none;"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Agentic RAG</h3>
+                    <p>Intelligent AI-powered research assistant</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/chat.html">Chat</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/api-docs" target="_blank">API Documentation</a></li>
+                        <li><a href="/health" target="_blank">API Health</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Agentic RAG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/chat.js"></script>
+</body>
+</html>

@@ -2,3 +2,6 @@ langchain
 langchain-core
 langgraph
 dotenv
+langchain-community
+langchain-openai
+langchain-experimental

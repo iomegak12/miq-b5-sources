@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-experimental
+langgraph
+
+wikipedia
+arxiv
+
+faiss-cpu
+dotenv
+
+art
+ipykernel
+
